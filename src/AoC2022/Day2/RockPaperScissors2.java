@@ -30,23 +30,23 @@ public class RockPaperScissors2 {
 
                 if(me.equals('X')) {
                     switch (opponent) {
-                        case 'A' -> points += (0+3);
-                        case 'B' -> points += (0+1);
-                        case 'C' -> points += (0+2);
+                        case 'A': points += (0+3); break;
+                        case 'B': points += (0+1); break;
+                        case 'C': points += (0+2); break;
                     }
                 }
                 else if(me.equals('Y')) {
                     switch (opponent) {
-                        case 'A' -> points += (3+1);
-                        case 'B' -> points += (3+2);
-                        case 'C' -> points += (3+3);
+                        case 'A': points += (3+1); break;
+                        case 'B': points += (3+2); break;
+                        case 'C': points += (3+3); break;
                     }
                 }
                 else if(me.equals('Z')) {
                     switch (opponent) {
-                        case 'A' -> points += (6+2);
-                        case 'B' -> points += (6+3);
-                        case 'C' -> points += (6+1);
+                        case 'A': points += (6+2); break;
+                        case 'B': points += (6+3); break;
+                        case 'C': points += (6+1); break;
                     }
                 }
                 line = reader.readLine();
