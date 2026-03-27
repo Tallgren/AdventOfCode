@@ -23,14 +23,14 @@ public class MonkeyInTheMiddle{
                 while (!monkey.getItems().isEmpty()) {
                     //different operation based on monkey
                     switch (monkeys.indexOf(monkey)) {
-                        case 0 -> worryLevel = itemList.get(0) * 7;
-                        case 1 -> worryLevel = itemList.get(0) * itemList.get(0);
-                        case 2 -> worryLevel = itemList.get(0) + 8;
-                        case 3 -> worryLevel = itemList.get(0) + 4;
-                        case 4 -> worryLevel = itemList.get(0) + 3;
-                        case 5 -> worryLevel = itemList.get(0) + 5;
-                        case 6 -> worryLevel = itemList.get(0) + 7;
-                        case 7 -> worryLevel = itemList.get(0) * 3;
+                        case 0: worryLevel = itemList.get(0) * 7; break;
+                        case 1: worryLevel = itemList.get(0) * itemList.get(0); break;
+                        case 2: worryLevel = itemList.get(0) + 8; break;
+                        case 3: worryLevel = itemList.get(0) + 4; break;
+                        case 4: worryLevel = itemList.get(0) + 3; break;
+                        case 5: worryLevel = itemList.get(0) + 5; break;
+                        case 6: worryLevel = itemList.get(0) + 7; break;
+                        case 7: worryLevel = itemList.get(0) * 3; break;
                     }
 
                     //worrylevel is divided by 3 rounded down when monkey about to throw
